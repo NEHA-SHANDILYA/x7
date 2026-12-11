@@ -1,0 +1,211 @@
+{
+  "info": {
+    "name": "Delivery App API",
+    "_postman_id": "12345678-aaaa-bbbb-cccc-1234567890ab",
+    "description": "Collection for Delivery App signup and OTP login",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Admin Signup",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@example.com\",\n  \"phone\": \"1234567890\",\n  \"name\": \"Admin\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/admins/signup",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","admins","signup"]
+        }
+      }
+    },
+    {
+      "name": "Admin Request OTP",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@example.com\",\n  \"role\": \"admin\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/admins/request-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","admins","request-otp"]
+        }
+      }
+    },
+    {
+      "name": "Admin Verify OTP",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@example.com\",\n  \"role\": \"admin\",\n  \"otp\": \"123456\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/admins/verify-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","admins","verify-otp"]
+        }
+      }
+    },
+
+    {
+      "name": "Merchant Signup",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"merchant@example.com\",\n  \"phone\": \"1234567890\",\n  \"name\": \"Merchant\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/merchants/signup",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","merchants","signup"]
+        }
+      }
+    },
+    {
+      "name": "Merchant Request OTP",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"merchant@example.com\",\n  \"role\": \"merchant\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/merchants/request-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","merchants","request-otp"]
+        }
+      }
+    },
+    {
+      "name": "Merchant Verify OTP",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"merchant@example.com\",\n  \"role\": \"merchant\",\n  \"otp\": \"123456\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/merchants/verify-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","merchants","verify-otp"]
+        }
+      }
+    },
+
+    {
+      "name": "Customer Signup",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"customer@example.com\",\n  \"phone\": \"1234567890\",\n  \"name\": \"Customer\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/customers/signup",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","customers","signup"]
+        }
+      }
+    },
+    {
+      "name": "Customer Request OTP",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"customer@example.com\",\n  \"role\": \"customer\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/customers/request-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","customers","request-otp"]
+        }
+      }
+    },
+    {
+      "name": "Customer Verify OTP",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"customer@example.com\",\n  \"role\": \"customer\",\n  \"otp\": \"123456\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/customers/verify-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","customers","verify-otp"]
+        }
+      }
+    },
+
+    {
+      "name": "Driver Signup",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"driver@example.com\",\n  \"phone\": \"1234567890\",\n  \"name\": \"Driver\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/drivers/signup",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","drivers","signup"]
+        }
+      }
+    },
+    {
+      "name": "Driver Request OTP",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"driver@example.com\",\n  \"role\": \"driver\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/drivers/request-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","drivers","request-otp"]
+        }
+      }
+    },
+    {
+      "name": "Driver Verify OTP",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"driver@example.com\",\n  \"role\": \"driver\",\n  \"otp\": \"123456\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/drivers/verify-otp",
+          "host": ["{{baseUrl}}"],
+          "path": ["api","v1","drivers","verify-otp"]
+        }
+      }
+    }
+  ]
+}
